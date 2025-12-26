@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32526.322
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Library", "Library", "{EC253302-6580-44F1-BEF2-680E3FA33DE8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ManteHosLib", "ManteHosLib\ManteHosLib.csproj", "{A1AE5FC0-BE72-4796-B185-A391D4419734}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{CF04A856-F81C-4A4B-B766-C4F2AF3D2AA6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Testing", "Testing", "{79C1352E-9DE0-4BB1-A2DB-A2C364FA64F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ManteHosObjectDesignTests", "ManteHosObjectDesignTests\ManteHosObjectDesignTests.csproj", "{99B96769-8C46-4E82-9109-A08A11062168}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ManteHosPersistenceTests", "ManteHosPersistenceTests\ManteHosPersistenceTests.csproj", "{2F43F354-5D3C-48BA-A632-00D79D6607EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DBTest", "DBTest\DBTest.csproj", "{DC8C27A9-5A88-4D23-82CB-CD7E9E5801EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ManteHosGUI", "ManteHosGUI\ManteHosGUI.csproj", "{04F7E16D-4E13-46B8-BF71-24E8135C1A01}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1AE5FC0-BE72-4796-B185-A391D4419734}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1AE5FC0-BE72-4796-B185-A391D4419734}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1AE5FC0-BE72-4796-B185-A391D4419734}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1AE5FC0-BE72-4796-B185-A391D4419734}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99B96769-8C46-4E82-9109-A08A11062168}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99B96769-8C46-4E82-9109-A08A11062168}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99B96769-8C46-4E82-9109-A08A11062168}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99B96769-8C46-4E82-9109-A08A11062168}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F43F354-5D3C-48BA-A632-00D79D6607EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F43F354-5D3C-48BA-A632-00D79D6607EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F43F354-5D3C-48BA-A632-00D79D6607EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F43F354-5D3C-48BA-A632-00D79D6607EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC8C27A9-5A88-4D23-82CB-CD7E9E5801EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC8C27A9-5A88-4D23-82CB-CD7E9E5801EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC8C27A9-5A88-4D23-82CB-CD7E9E5801EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC8C27A9-5A88-4D23-82CB-CD7E9E5801EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04F7E16D-4E13-46B8-BF71-24E8135C1A01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04F7E16D-4E13-46B8-BF71-24E8135C1A01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04F7E16D-4E13-46B8-BF71-24E8135C1A01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04F7E16D-4E13-46B8-BF71-24E8135C1A01}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A1AE5FC0-BE72-4796-B185-A391D4419734} = {EC253302-6580-44F1-BEF2-680E3FA33DE8}
+		{99B96769-8C46-4E82-9109-A08A11062168} = {79C1352E-9DE0-4BB1-A2DB-A2C364FA64F5}
+		{2F43F354-5D3C-48BA-A632-00D79D6607EE} = {79C1352E-9DE0-4BB1-A2DB-A2C364FA64F5}
+		{DC8C27A9-5A88-4D23-82CB-CD7E9E5801EB} = {79C1352E-9DE0-4BB1-A2DB-A2C364FA64F5}
+		{04F7E16D-4E13-46B8-BF71-24E8135C1A01} = {CF04A856-F81C-4A4B-B766-C4F2AF3D2AA6}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {661375C2-F2E3-4E38-9120-C4BEE969CEF7}
+	EndGlobalSection
+EndGlobal
